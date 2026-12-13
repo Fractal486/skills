@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brush Icons"
+  short_description: "Draw hand-drawn ink-brush icons as plain SVG"
+  default_prompt: "Use $brush-icons to draw the requested icons."
