@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-hover="x:-1.5 y:-1.5" data-ease="spring" data-duration="700">
+    <circle cx="10.5" cy="10.5" r="5.5" fill="var(--screen)"/>
+    <path d="M14.5 14.5l4.5 4.5"/>
+  </g>
+</svg>

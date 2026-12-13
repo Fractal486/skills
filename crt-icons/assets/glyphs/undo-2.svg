@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-hover="x:-1.5" data-ease="spring" data-duration="700">
+    <path d="M10 4 5 9l5 5"/>
+    <path d="M5 9h9.5a5 5 0 0 1 0 10H11" data-draw="30" data-duration="500"/>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "CRT Icons"
+  short_description: "Make glowing CRT-screen icons with colour presets and optional motion"
+  default_prompt: "Use $crt-icons to make the requested icons."

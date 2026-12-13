@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-hover="y:-1.25" data-ease="spring" data-duration="700">
+    <path d="M7 7H3.5q0 5 5 5M17 7h3.5q0 5-5 5" stroke-width="1.25"/>
+    <path d="M7 4.5h10V10a5 5 0 0 1-10 0Z" fill="var(--screen)"/>
+  </g>
+  <path d="M12 15v5m-4 0h8" data-hover="scale-y:1.25" data-origin="12 20" data-ease="spring" data-duration="700"/>
+</svg>

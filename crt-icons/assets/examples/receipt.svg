@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="crt-receipt-cyan-tile" width="48" height="48" viewBox="0 0 48 48" fill="none"><style>
+.crt-receipt-cyan-tile-p0 { transform-box: view-box; transform-origin: 12px 12px; transform: translate(0px, 0px) rotate(0deg) scale(1, 1); opacity: 1; }
+.crt-receipt-cyan-tile-p0 { transition: transform 300ms cubic-bezier(0.23, 1, 0.32, 1), opacity 300ms cubic-bezier(0.23, 1, 0.32, 1); }
+@keyframes crt-receipt-cyan-tile-p0-draw { from { stroke-dashoffset: 7; } to { stroke-dashoffset: 0; } }
+.crt-receipt-cyan-tile:hover .crt-receipt-cyan-tile-p0,
+.crt-receipt-cyan-tile[data-play] .crt-receipt-cyan-tile-p0,
+[data-play] .crt-receipt-cyan-tile .crt-receipt-cyan-tile-p0,
+.crt-trigger:hover .crt-receipt-cyan-tile .crt-receipt-cyan-tile-p0,
+.crt-trigger:focus-visible .crt-receipt-cyan-tile .crt-receipt-cyan-tile-p0 { transform: translate(0px, 0px) rotate(0deg) scale(1, 1); opacity: 1; transition-duration: 350ms; transition-delay: 0ms; transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1); animation: crt-receipt-cyan-tile-p0-draw 350ms cubic-bezier(0.23, 1, 0.32, 1) 0ms backwards; }
+.crt-receipt-cyan-tile-p1 { transform-box: view-box; transform-origin: 12px 12px; transform: translate(0px, 0px) rotate(0deg) scale(1, 1); opacity: 1; }
+.crt-receipt-cyan-tile-p1 { transition: transform 300ms cubic-bezier(0.23, 1, 0.32, 1), opacity 300ms cubic-bezier(0.23, 1, 0.32, 1); }
+@keyframes crt-receipt-cyan-tile-p1-draw { from { stroke-dashoffset: 5; } to { stroke-dashoffset: 0; } }
+.crt-receipt-cyan-tile:hover .crt-receipt-cyan-tile-p1,
+.crt-receipt-cyan-tile[data-play] .crt-receipt-cyan-tile-p1,
+[data-play] .crt-receipt-cyan-tile .crt-receipt-cyan-tile-p1,
+.crt-trigger:hover .crt-receipt-cyan-tile .crt-receipt-cyan-tile-p1,
+.crt-trigger:focus-visible .crt-receipt-cyan-tile .crt-receipt-cyan-tile-p1 { transform: translate(0px, 0px) rotate(0deg) scale(1, 1); opacity: 1; transition-duration: 350ms; transition-delay: 120ms; transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1); animation: crt-receipt-cyan-tile-p1-draw 350ms cubic-bezier(0.23, 1, 0.32, 1) 120ms backwards; }
+@media (prefers-reduced-motion: reduce) { .crt-receipt-cyan-tile * { transition: none !important; animation: none !important; } }
+</style><defs><filter id="crt-receipt-cyan-tile-glow" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feFlood flood-color="#62cbff" flood-opacity="0.6"/><feComposite in2="b" operator="in" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter><radialGradient id="crt-receipt-cyan-tile-bg" gradientUnits="userSpaceOnUse" cx="24" cy="0" r="48" gradientTransform="translate(24 0) scale(1.2 1) translate(-24 0)"><stop offset="0" stop-color="#2a2a26"/><stop offset="0.7" stop-color="#1b1b18"/></radialGradient><clipPath id="crt-receipt-cyan-tile-clip"><path d="M10.56 0H37.44A10.56 10.56 0 0 1 48 10.56V37.44A10.56 10.56 0 0 1 37.44 48H10.56A10.56 10.56 0 0 1 0 37.44V10.56A10.56 10.56 0 0 1 10.56 0Z"/></clipPath><filter id="crt-receipt-cyan-tile-inset" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter><pattern id="crt-receipt-cyan-tile-scan" width="48" height="3" patternUnits="userSpaceOnUse"><rect width="48" height="1" fill="#000" fill-opacity="0.18"/></pattern></defs><g clip-path="url(#crt-receipt-cyan-tile-clip)"><rect width="48" height="48" fill="url(#crt-receipt-cyan-tile-bg)"/><g filter="url(#crt-receipt-cyan-tile-glow)"><svg x="9.6" y="9.6" width="28.8" height="28.8" viewBox="0 0 24 24" overflow="visible" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" color="#62cbff">
+  <path d="M5.5 4 9 5.75 12 4l3 1.75L18.5 4v16L15 18.25 12 20l-3-1.75L5.5 20Z"/>
+  <path d="M9 10h6" stroke-width="1.25" stroke-dasharray="7 8" class="crt-receipt-cyan-tile-p0"/>
+  <path d="M9 14h4" stroke-width="1.25" stroke-dasharray="5 6" class="crt-receipt-cyan-tile-p1"/>
+</svg></g><rect width="48" height="48" fill="url(#crt-receipt-cyan-tile-scan)"/><path d="M-48 -48H96V96H-48ZM10.56 0H37.44A10.56 10.56 0 0 1 48 10.56V37.44A10.56 10.56 0 0 1 37.44 48H10.56A10.56 10.56 0 0 1 0 37.44V10.56A10.56 10.56 0 0 1 10.56 0Z" fill="#000" fill-rule="evenodd" fill-opacity="0.7" transform="translate(0 0.5)" filter="url(#crt-receipt-cyan-tile-inset)"/></g></svg>

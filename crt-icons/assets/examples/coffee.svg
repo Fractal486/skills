@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="crt-coffee-cyan-tile" width="48" height="48" viewBox="0 0 48 48" fill="none"><style>
+.crt-coffee-cyan-tile-p0 { transform-box: view-box; transform-origin: 12px 12px; transform: translate(0px, 0px) rotate(0deg) scale(1, 1); opacity: 1; }
+.crt-coffee-cyan-tile-p0 { transition: transform 300ms cubic-bezier(0.23, 1, 0.32, 1), opacity 300ms cubic-bezier(0.23, 1, 0.32, 1); }
+.crt-coffee-cyan-tile:hover .crt-coffee-cyan-tile-p0,
+.crt-coffee-cyan-tile[data-play] .crt-coffee-cyan-tile-p0,
+[data-play] .crt-coffee-cyan-tile .crt-coffee-cyan-tile-p0,
+.crt-trigger:hover .crt-coffee-cyan-tile .crt-coffee-cyan-tile-p0,
+.crt-trigger:focus-visible .crt-coffee-cyan-tile .crt-coffee-cyan-tile-p0 { transform: translate(0px, -1px) rotate(0deg) scale(1, 1); opacity: 0.45; transition-duration: 600ms; transition-delay: 0ms; transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1); }
+.crt-coffee-cyan-tile-p1 { transform-box: view-box; transform-origin: 12px 12px; transform: translate(0px, 0px) rotate(0deg) scale(1, 1); opacity: 1; }
+.crt-coffee-cyan-tile-p1 { transition: transform 300ms cubic-bezier(0.23, 1, 0.32, 1), opacity 300ms cubic-bezier(0.23, 1, 0.32, 1); }
+.crt-coffee-cyan-tile:hover .crt-coffee-cyan-tile-p1,
+.crt-coffee-cyan-tile[data-play] .crt-coffee-cyan-tile-p1,
+[data-play] .crt-coffee-cyan-tile .crt-coffee-cyan-tile-p1,
+.crt-trigger:hover .crt-coffee-cyan-tile .crt-coffee-cyan-tile-p1,
+.crt-trigger:focus-visible .crt-coffee-cyan-tile .crt-coffee-cyan-tile-p1 { transform: translate(0px, -1px) rotate(0deg) scale(1, 1); opacity: 0.45; transition-duration: 600ms; transition-delay: 120ms; transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1); }
+@media (prefers-reduced-motion: reduce) { .crt-coffee-cyan-tile * { transition: none !important; animation: none !important; } }
+</style><defs><filter id="crt-coffee-cyan-tile-glow" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1" result="b"/><feFlood flood-color="#62cbff" flood-opacity="0.6"/><feComposite in2="b" operator="in" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter><radialGradient id="crt-coffee-cyan-tile-bg" gradientUnits="userSpaceOnUse" cx="24" cy="0" r="48" gradientTransform="translate(24 0) scale(1.2 1) translate(-24 0)"><stop offset="0" stop-color="#2a2a26"/><stop offset="0.7" stop-color="#1b1b18"/></radialGradient><clipPath id="crt-coffee-cyan-tile-clip"><path d="M10.56 0H37.44A10.56 10.56 0 0 1 48 10.56V37.44A10.56 10.56 0 0 1 37.44 48H10.56A10.56 10.56 0 0 1 0 37.44V10.56A10.56 10.56 0 0 1 10.56 0Z"/></clipPath><filter id="crt-coffee-cyan-tile-inset" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter><pattern id="crt-coffee-cyan-tile-scan" width="48" height="3" patternUnits="userSpaceOnUse"><rect width="48" height="1" fill="#000" fill-opacity="0.18"/></pattern></defs><g clip-path="url(#crt-coffee-cyan-tile-clip)"><rect width="48" height="48" fill="url(#crt-coffee-cyan-tile-bg)"/><g filter="url(#crt-coffee-cyan-tile-glow)"><svg x="9.6" y="9.6" width="28.8" height="28.8" viewBox="0 0 24 24" overflow="visible" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" color="#62cbff">
+  <path d="M4 10h12v4a6 6 0 0 1-12 0Z"/>
+  <path d="M16 11h1.5a3 3 0 0 1 0 6H15"/>
+  <path d="M8 7c1-1-.75-1.75.25-2.75" stroke-width="1.25" class="crt-coffee-cyan-tile-p0"/>
+  <path d="M12 7c1-1-.75-1.75.25-2.75" stroke-width="1.25" class="crt-coffee-cyan-tile-p1"/>
+</svg></g><rect width="48" height="48" fill="url(#crt-coffee-cyan-tile-scan)"/><path d="M-48 -48H96V96H-48ZM10.56 0H37.44A10.56 10.56 0 0 1 48 10.56V37.44A10.56 10.56 0 0 1 37.44 48H10.56A10.56 10.56 0 0 1 0 37.44V10.56A10.56 10.56 0 0 1 10.56 0Z" fill="#000" fill-rule="evenodd" fill-opacity="0.7" transform="translate(0 0.5)" filter="url(#crt-coffee-cyan-tile-inset)"/></g></svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 20h5" stroke-width="1.25" opacity=".5" data-rest="scale-x:.55" data-hover="scale-x:1" data-origin="4 20" data-duration="400"/>
+  <g data-hover="x:2" data-duration="400">
+    <path d="m4 18 1-4L14.5 4.5a2.12 2.12 0 0 1 3 3L8 17Z"/>
+    <path d="m12.5 6.5 3 3" stroke-width="1.25"/>
+  </g>
+</svg>
