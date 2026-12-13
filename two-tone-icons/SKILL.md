@@ -51,8 +51,10 @@ Plain strokes (no paint) are the default outline. In code, define the four once 
 
 ## Examples
 
-Six worked icons are in [assets/examples/](assets/examples/), with all of them rendered in
-[assets/examples.png](assets/examples.png). Three show the paints at work (outer `<svg>` omitted):
+The set includes 158 ready-to-use SVGs in [assets/examples/](assets/examples/). The house is
+named `home.svg`. Use `panel-left.svg` for a left sidebar and `side-panel.svg` for a right sidebar.
+Browse them at 16px and 4× on light and dark backgrounds in the [preview sheet](assets/examples.png).
+These three examples show how to combine the paints. Each snippet goes inside the outer `<svg>`.
 
 **Toggle:** a Filled surface and a Solid focal mark.
 
@@ -80,8 +82,8 @@ it, so the outline stays crisp.
 <path d="M9.5 2.5v11"/>
 ```
 
-The others: a calendar (outline, header line, one Solid day), a house (Filled body, stroked door),
-and a popover (Filled panel with a strong and a Faint line, over an outlined trigger).
+The calendar uses a solid square for the selected day. The house has a filled body and a stroked
+door. The popover pairs a strong and a faint line inside a filled panel above its trigger.
 
 ## Check by rendering
 

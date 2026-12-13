@@ -64,7 +64,8 @@ const THEMES = [
   { ink: "#262624", ground: "#ffffff", label: "#77776f" },
 ];
 const BIG = size * 4;
-const COLUMNS = 6;
+// Keep the two stacked themes roughly square, up to sixteen icons across.
+const COLUMNS = Math.min(16, icons.length, Math.ceil(Math.sqrt(icons.length * THEMES.length)));
 const CELL_W = Math.max(150, BIG + size + 60);
 const CELL_H = BIG + 54;
 const rows = Math.ceil(icons.length / COLUMNS);
